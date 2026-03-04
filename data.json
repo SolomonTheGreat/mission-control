@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {"name": "这周赚5000", "priority": "high", "status": "pending", "progress": 0},
+    {"name": "配置企业微信Demo", "priority": "high", "status": "pending", "progress": 0},
+    {"name": "录制投资人视频", "priority": "medium", "status": "pending", "progress": 0},
+    {"name": "物色技术合伙人", "priority": "medium", "status": "in-progress", "progress": 30},
+    {"name": "准备简历面试", "priority": "low", "status": "in-progress", "progress": 20}
+  ],
+  "history": [
+    {"name": "创建 Mission Control Dashboard", "time": "20:15", "date": "2026-03-04"},
+    {"name": "分析 Alex Finn Mission Control文章", "time": "19:00", "date": "2026-03-04"},
+    {"name": "读取微信群聊截图", "time": "15:10", "date": "2026-03-04"},
+    {"name": "小红书封面图生成", "time": "12:09", "date": "2026-03-04"},
+    {"name": "安装 z-card-image 技能", "time": "12:07", "date": "2026-03-04"},
+    {"name": "安装 browser-automation 技能", "time": "12:04", "date": "2026-03-04"},
+    {"name": "职业发展分析文档", "time": "23:24", "date": "2026-03-03"},
+    {"name": "投资人Demo开发", "time": "23:02", "date": "2026-03-03"},
+    {"name": "建立PDF格式标准", "time": "23:00", "date": "2026-02-03"},
+    {"name": "创建任务格式规范", "time": "23:00", "date": "2026-02-05"},
+    {"name": "课程设计方案", "time": "23:00", "date": "2026-02-02"},
+    {"name": "微信Bot框架完成", "time": "23:00", "date": "2026-02-02"},
+    {"name": "Clawdbot教程微信版", "time": "23:00", "date": "2026-02-02"},
+    {"name": "建立Git备份系统", "time": "23:00", "date": "2026-02-03"},
+    {"name": "文章生成流程建立", "time": "23:00", "date": "2026-02-03"}
+  ],
+  "system": {
+    "gateway": "运行中 (PID 5864)",
+    "whatsapp": "已连接",
+    "model": "MiniMax-M2.5",
+    "start_time": "2026-03-04 12:23"
+  }
+}
